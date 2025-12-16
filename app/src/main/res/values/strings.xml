@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BMI</string>
+    <string name="kalkulator_bmi_java">Kalkulator BMI (Java)</string>
+    <string name="wzrost_cm">Wzrost (cm)</string>
+    <string name="waga_kg">Waga (kg)</string>
+    <string name="oblicz_bmi">Oblicz BMI</string>
+    <string name="_0_0">0.0</string>
+    <string name="wpisz_dane">Wpisz dane</string>
+    <string name="kalkulator_bmi">Kalkulator BMI</string>
+    <string name="wzrost_cm_">Wzrost (cm)</string>
+    <string name="waga_kg_">Waga (kg)</string>
+    <string name="wybierz_p_e">Wybierz płeć:</string>
+    <string name="kobieta">Kobieta</string>
+    <string name="m_czyzna">Mężczyzna</string>
+    <string name="oblicz_bmi_">Oblicz BMI</string>
+    <string name="_0_0_">0.0</string>
+    <string name="wpisz_dane_">Wpisz dane</string>
+</resources>
